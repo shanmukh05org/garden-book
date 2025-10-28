@@ -1,0 +1,17 @@
+import React from "react";
+type SvgProps = React.SVGProps<SVGSVGElement>;
+
+export const KeyboardLeftIcon: React.FC<SvgProps> = (props) => {
+  return (
+    <svg
+      width="7"
+      height="10"
+      viewBox="0 0 7 10"
+      fill="currentColor"
+      xmlns="http://www.w3.org/2000/svg"
+      {...props}
+    >
+      <path d="M5.66797 10L0.667969 5L5.66797 0L6.83464 1.16667L3.0013 5L6.83464 8.83333L5.66797 10Z" />
+    </svg>
+  );
+};
